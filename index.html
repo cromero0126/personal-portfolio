@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Charlie Star, an aspiring software developer building Python and Flask applications with web technologies.">
+  <meta name="theme-color" content="#172B4D">
+
+  <!-- Link preview tags. Add og:url and og:image with absolute URLs once the site is hosted -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Charlie Star - Portfolio">
+  <meta property="og:description" content="Aspiring software developer building Python and Flask applications with web technologies.">
+  <meta name="twitter:card" content="summary">
+  <!-- <meta property="og:image" content="https://your-site.example/preview.png"> -->
+
+  <title>Charlie Star - Portfolio</title>
+
+  <!-- Inline favicon so the browser does not request a missing file -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172B4D'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3ECS%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Skip Link for Keyboard and Screen Reader Users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header and Navigation -->
+  <header class="site-header">
+    <a class="site-brand" href="#top">Charlie Star</a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+
+      <!-- Hamburger Button (visible on small screens only) -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navigation-links"
+      >
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span>Menu</span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navigation-links">
+        <li><a class="nav-link" href="#about-me">About Me</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#recommendations">Recommendations</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- About Me -->
+    <section class="section" id="about-me">
+      <div class="section-container about">
+
+        <!-- Replace width and height with the real pixel size of the file to prevent layout shift -->
+        <img
+          class="profile-image"
+          src="laptop_work.gif"
+          alt="Developer working on a laptop"
+          width="420"
+          height="280"
+        >
+
+        <div class="profile-message">
+          <h1>
+            Hi, I'm Charlie Star!
+            <img class="wave-icon" src="html_finalprojimages/waving-hand.png" alt="" width="60" height="60">
+          </h1>
+          <p>
+            I am an aspiring software developer with hands-on experience building Python-based
+            applications and integrating web technologies. I developed a Flask web application
+            that uses IBM Watson Natural Language Processing to analyze emotions through API
+            integration. My experience includes Python, HTML, CSS, JavaScript, backend development,
+            and application testing. I enjoy learning new technologies and building practical,
+            user-friendly solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View projects</a>
+            <!-- Placeholder: add href="resume.pdf" and the download attribute when the file is ready -->
+            <a class="btn btn-outline">Download resume</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section-container">
+        <h2 class="section-title">Skills</h2>
+
+        <ul class="skills-grid">
+          <li class="skill card">
+            <img src="html_finalprojimages/html5.png" alt="" width="65" height="65" loading="lazy">
+            <h3>HTML5</h3>
+            <p>Web Structure</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/js.jpeg" alt="" width="65" height="65" loading="lazy">
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/CSS3.png" alt="" width="65" height="65" loading="lazy">
+            <h3>CSS3</h3>
+            <p>Web Styling</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/c++.png" alt="" width="65" height="65" loading="lazy">
+            <h3>C++</h3>
+            <p>Programming</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/python.png" alt="" width="65" height="65" loading="lazy">
+            <h3>Python</h3>
+            <p>Programming</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/flask.png" alt="" width="65" height="65" loading="lazy">
+            <h3>Flask</h3>
+            <p>Python Web Framework</p>
+          </li>
+
+          <li class="skill card">
+            <img src="html_finalprojimages/java.png" alt="" width="65" height="65" loading="lazy">
+            <h3>Java</h3>
+            <p>Programming</p>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="section-container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+          <article class="project-card card">
+            <h3>Emotion Detection Application</h3>
+            <p>
+              Developed a Python and Flask web application integrating IBM Watson Natural
+              Language Processing to identify five emotions in user-submitted text and
+              determine the dominant emotion.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>IBM Watson NLP</li>
+            </ul>
+            <div class="project-links">
+              <!-- Placeholder: add href="https://github.com/your-username/your-repo" to activate -->
+              <a class="project-link" target="_blank" rel="noopener noreferrer" href="https://github.com/cromero0126/oaqjp-final-project-emb-ai">View on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+
+          <article class="project-card card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              Designed and developed a single-page portfolio using HTML, CSS, and JavaScript,
+              featuring structured content, navigation links, project descriptions, and
+              interactive elements.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <!-- Placeholder: add href="https://github.com/your-username/your-repo" to activate -->
+              <a class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+
+          <article class="project-card card">
+            <h3>Python Application Testing</h3>
+            <p>
+              Created automated unit tests for a Python application, validated multiple
+              emotion-detection scenarios, implemented input error handling, and achieved
+              a Pylint score of 10.00/10.
+            </p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Unit Testing</li>
+              <li>Pylint</li>
+            </ul>
+            <div class="project-links">
+              <!-- Placeholder: add href="https://github.com/your-username/your-repo" to activate -->
+              <a class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section class="section" id="recommendations">
+      <div class="section-container">
+        <h2 class="section-title">Recommendations</h2>
+
+        <!-- Replace these with real, attributed recommendations before publishing -->
+        <div class="recommendations-grid" id="recommendations-grid">
+
+          <figure class="recommendation card">
+            <blockquote class="recommendation-text">
+              Charlie consistently demonstrates strong problem-solving skills and a willingness
+              to learn. His collaborative approach and attention to detail make him a valuable
+              contributor to any development team.
+            </blockquote>
+          </figure>
+
+          <figure class="recommendation card">
+            <blockquote class="recommendation-text">
+              Working with Charlie on application development was a great experience. He
+              approaches technical challenges methodically, communicates clearly, and takes
+              pride in delivering reliable, well-tested solutions.
+            </blockquote>
+          </figure>
+
+          <figure class="recommendation card">
+            <blockquote class="recommendation-text">
+              Charlie is a dedicated developer who takes initiative and embraces new
+              technologies. His curiosity, adaptability, and commitment to continuous
+              improvement make him an excellent teammate.
+            </blockquote>
+          </figure>
+
+        </div>
+
+        <!-- Recommendation Form -->
+        <form class="recommendation-form" id="recommendation-form" novalidate>
+          <fieldset>
+            <legend>Leave a Recommendation</legend>
+
+            <div class="form-field">
+              <label for="recommendation-name">Name (optional)</label>
+              <input
+                type="text"
+                id="recommendation-name"
+                name="name"
+                autocomplete="name"
+                maxlength="60"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="recommendation-message">Recommendation</label>
+              <textarea
+                id="recommendation-message"
+                name="message"
+                rows="5"
+                maxlength="600"
+                placeholder="Write your recommendation here..."
+                aria-describedby="recommendation-error"
+                required
+              ></textarea>
+
+              <!-- Shown by the script when the message is empty -->
+              <p class="form-error" id="recommendation-error" role="alert" hidden>
+                Please write a recommendation before submitting.
+              </p>
+            </div>
+
+            <div class="form-button-container">
+              <button class="btn" type="submit">Submit recommendation</button>
+            </div>
+          </fieldset>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer and Contact Details -->
+  <!-- Replace the placeholder email and phone number before publishing -->
+  <footer class="site-footer" id="contact">
+    <div class="section-container">
+      <h2 class="footer-title">Contact</h2>
+
+      <ul class="contact-list">
+        <li class="contact-item">
+          <img src="html_finalprojimages/envelope.png" alt="" width="20" height="20">
+          <a href="mailto:charlie.star@example.com">charlie.star@example.com</a>
+        </li>
+
+        <li class="contact-item">
+          <img src="html_finalprojimages/phone.png" alt="" width="20" height="20">
+          <a href="tel:+15550102026">+1 (555) 010-2026</a>
+        </li>
+
+        <!-- Placeholders: add href with your real profile URLs to activate -->
+        <li class="contact-item">
+          <a target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+
+        <li class="contact-item">
+          <a target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+      </ul>
+
+      <p class="copyright">&copy; 2026 Charlie Star</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button (the script shows it after scrolling) -->
+  <a class="back-to-top" href="#top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="48" height="48" aria-hidden="true" focusable="false">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+  </a>
+
+  <!-- Recommendation Confirmation Dialog -->
+  <dialog class="popup" id="confirmation-dialog" aria-labelledby="confirmation-title">
+    <div class="popup-content">
+      <img src="html_finalprojimages/checkmark.svg" alt="" width="60" height="60">
+
+      <h2 class="popup-title" id="confirmation-title">Thanks for leaving a recommendation!</h2>
+      <p>Your recommendation now appears in the Recommendations section above.</p>
+
+      <!-- A form with method "dialog" closes the dialog without any script -->
+      <form method="dialog">
+        <button class="btn" type="submit" autofocus>OK</button>
+      </form>
+    </div>
+  </dialog>
+
+</body>
+</html>
